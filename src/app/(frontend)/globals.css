@@ -1,0 +1,51 @@
+:root{color-scheme:light dark;--bg:light-dark(#fbf6ec,#17110d);--ink:light-dark(#22160f,#f6ecdf);--soft:light-dark(#6b5546,#c9b6a5);--red:#9c3418;--red2:light-dark(#9c3418,#7d2912);--sun:#f2c230;--logo-cream:#f3ecdd;--logo-leaf:#4E9A63;--logo-gold:#c9a227;--card:light-dark(#ffffff,#241a14);--line:light-dark(#e6d8c4,#3a2c22)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 var(--font),Archivo,system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(28px,4vw,56px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1180px;margin:0 auto}
+.hero{background:var(--red2);color:#fbf1e2}
+.top{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:32px;align-items:center}
+.brand{display:flex;align-items:center;gap:10px;margin:0 0 18px}
+.brand .mark{height:34px;width:auto;display:block}
+.brand .ride{font-weight:800;font-size:16px;letter-spacing:.3em;color:var(--logo-gold);padding-top:4px}
+h1{font-weight:800;font-size:clamp(34px,5.4vw,52px);line-height:1.05;margin:0 0 16px}
+.lead{font-size:17px;max-width:34em;margin:0 0 22px;color:#f5e2cc}
+.price{display:flex;flex-wrap:wrap;gap:12px 28px}
+.price div{font-size:15px;color:#f5e2cc}
+.price strong{display:block;font-size:30px;line-height:1.1;color:#fff}
+svg.bus{width:100%;height:auto;display:block}
+.grid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:36px;align-items:start}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:clamp(18px,3vw,30px)}
+h2{font-size:26px;line-height:1.1;margin:0 0 18px}
+label{display:block;font-weight:600;font-size:15px;margin:16px 0 6px}
+input,select{width:100%;font:inherit;font-size:16px;padding:11px 12px;min-height:46px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink)}
+input:focus,select:focus,.go:focus-visible,.opt input:focus-visible+span,.day input:focus-visible+span{outline:3px solid var(--sun);outline-offset:2px}
+.opts{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.days{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.opt,.day{position:relative;margin:0}
+.opt input,.day input{position:absolute;opacity:0;width:1px;height:1px}
+.opt span,.day span{display:block;padding:12px 14px;border:2px solid var(--line);border-radius:10px;cursor:pointer;font-weight:400;min-height:46px}
+.opt span b,.day span b{display:block;font-size:17px}
+.day em{display:block;font-style:normal;font-size:14px;color:var(--soft)}
+.day small{display:block;font-size:14px;color:var(--red)}
+.day.full span{opacity:.5;cursor:not-allowed}
+.opt input:checked+span,.day input:checked+span{border-color:var(--red);background:light-dark(#fbe9df,#3a1d12)}
+.lieu{margin-top:8px}
+.total{display:flex;justify-content:space-between;align-items:baseline;gap:12px;border-top:1px solid var(--line);margin-top:22px;padding-top:16px}
+.total strong{font-size:30px}
+.go{display:block;width:100%;text-align:center;margin-top:16px;background:var(--red);color:#fff;border:0;font:800 18px var(--font),sans-serif;padding:14px;border-radius:12px;min-height:50px;cursor:pointer}
+.go:disabled{opacity:.6;cursor:wait}
+.err{color:light-dark(#9c3418,#f2a58a);font-size:14px;margin:8px 0 0;min-height:1em}
+.done .code{font-size:34px;font-weight:800;letter-spacing:.08em;color:var(--red);margin:0 0 12px}
+.done ul{padding-left:1.2em;margin:0 0 14px}
+.ghost{display:block;text-align:center;border:2px solid var(--red);color:var(--red);text-decoration:none;font-weight:600;padding:12px;border-radius:12px}
+aside ol{margin:0;padding-left:1.2em}
+aside li{margin:0 0 14px}
+aside h3{font-size:19px;margin:0 0 12px}
+.box{border-left:4px solid var(--sun);padding:4px 0 4px 16px;margin-top:26px}
+footer{color:var(--soft);font-size:14px;border-top:1px solid var(--line)}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
+footer a{color:var(--soft)}
+@media(max-width:760px){.top,.grid{grid-template-columns:minmax(0,1fr)}svg.bus{max-width:520px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
